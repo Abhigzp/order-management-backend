@@ -1,0 +1,33 @@
+{
+  "name": "order-management-backend",
+  "version": "1.0.0",
+  "description": "Scalable backend architecture for an Order Management Platform featuring secure authentication, role-based access control, global error handling, modular service design, RESTful APIs, email services, payment processing, and third-party integrations. Built with clean, maintainable code and structured for scalability and production-ready deployment.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.2.3",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@prisma/client": "^7.4.0",
+    "aws-sdk": "^2.1693.0",
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "helmet": "^8.1.0",
+    "joi": "^18.0.2",
+    "jsonwebtoken": "^9.0.3",
+    "morgan": "^1.10.1",
+    "nodemailer": "^8.0.1",
+    "prisma": "^7.4.0",
+    "winston": "^3.19.0"
+  }
+}
